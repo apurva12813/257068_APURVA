@@ -1,9 +1,9 @@
 Below comment tag is used as an comment. This don't show output for comment purpose
 
 #this is comment
-""" for multil
+""" for multiline
 
-casting : is used to change the datatype iin python
+#casting : is used to change the datatype iin python
 num= 5
 text= str(num)
 print(text)
@@ -39,7 +39,8 @@ print(x,y)
 12 abcd
 
 
-two types of varible = global   local
+two types of varible =
+1)global   2)local
 
 
 b = "elephant"
@@ -70,7 +71,7 @@ print(a+"   "+b)
 
 
 
-FORMAT TAG  If you add the content of the other type inside the string
+#FORMAT TAG  If you add the content of the other type inside the string
 a = 10
 print(f"your age is {a}")
 >>>your age is 10
@@ -164,18 +165,6 @@ false
 bitwise operator??
 #bitwise operators : used to compare binary number
 # &, ~, <<, >>,^, | alt num lock on 124
-
-
-
-
-below 0 freezing
-0 to 10 very cold
-10 - 20 cold
-20 - 30 pleasant cold
- 30-40 hot
-above 40 very hot
-
-
 
 
 #List : are used to store the multiple values in the single variable
@@ -487,6 +476,7 @@ empId       name            dept
                                                
 ----------- ----------- ----------- -----------
           3           2           3           1
+
 
 
 
